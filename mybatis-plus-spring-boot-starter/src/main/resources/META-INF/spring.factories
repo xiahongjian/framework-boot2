@@ -1,0 +1,3 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+fun.holdon.framework.boot2.mybatisplus.starter.AutoFillAutoConfiguration,\
+fun.holdon.framework.boot2.mybatisplus.starter.PluginAutoConfiguration
